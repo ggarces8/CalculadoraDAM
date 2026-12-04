@@ -3,3 +3,4 @@ pull: Descarga cambios del repositorio remoto y los combina directamente en la r
 push: Sube mis commits locales ya confirmados al repositorio remoto en GitHub.
 merge: Fusiona los cambios de una rama dentro de otra.
 clone: Descarga un repositorio remoto completo para poder empezar a trabajar en él.
+clone: También permite clonar desde rutas locales o URLs de GitHub.

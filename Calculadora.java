@@ -24,4 +24,3 @@ System.out.println("Resta 5 - 2 = " + calc.restar(5, 2));
 System.out.println("Multiplicación 4 * 3 = " + calc.multiplicar(4, 3));
 }
 }
-// TODO borrar: línea errónea de prueba
